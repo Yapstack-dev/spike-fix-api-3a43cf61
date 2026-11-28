@@ -43,7 +43,7 @@ app.post('/people', (req, res) => {
 });
 
 app.get('/people', (req, res) => {
-  res.json(people);
+  res.json({ count: people.length, people });
 });
 
 app.use((err, req, res, next) => {

@@ -29,7 +29,7 @@ curl -X POST http://localhost:3000/people -H 'Content-Type: application/json' -d
 ```
 
 ### GET /people
-Response: JSON array of people, e.g. `[{"id":1,"name":"Ada","age":36}]`.
+Response: JSON object with the number of people and the list, e.g. `{"count":1,"people":[{"id":1,"name":"Ada","age":36}]}`.
 
 ```
 curl http://localhost:3000/people
